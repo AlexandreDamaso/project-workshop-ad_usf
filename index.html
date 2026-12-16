@@ -1,11 +1,55 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>USF</title>
+  <link rel="icon" type="image/x-icon" href="./public/favicon.ico" />
+  <link rel="stylesheet" href="src/css/style.css">
 </head>
+
 <body>
-  
+  <div class="container">
+    <img id="logo-title-img" src="./src/image/logo_ad.png" alt="Logo AD Clima" />
+    <h1>Calculadora de Hidratação para Dengue</h1>
+
+    <input 
+      type="text" 
+      name="peso" 
+      id="peso" 
+      inputmode="decimal" 
+      placeholder="Digite o peso em Kg"
+      oninput="apenasNumerosEVirgula(this)">
+
+    <div class="botoes">
+      <button class="calcular">Calcular</button>
+      <button class="limpar">Limpar</button>
+    </div>
+    <div id="resultado">
+      <p class="res resTitle">RESULTADO</p>
+      <p class="res">Grupo: <span id="res-grupo">Adulto</span></p>
+      <p class="res">Peso do Paciente: <span id="res-peso">0</span></p>
+      <p class="res">Total de líquido em 24h: <span id="res-total-liquido">0</span> ml</p>
+      <p class="resRecuo2">- Soro: <span id="res-soro">0</span> ml</p>
+      <p class="resRecuo2">- Outros líquidos: <span id="res-outros">0</span> ml</p><br>
+
+      <p class="res">Sugestão por Período:</p>
+      <p class="resRecuo1">Manhã (50%): <span id="res-manha">0</span> ml</p>
+      <p class="resRecuo2">- Soro: <span id="res-soro-manha">0</span> ml</p>
+      <p class="resRecuo2">- Outros líquidos: <span id="res-outros-manha">0</span> ml</p>
+
+      <p class="resRecuo1">Tarde (25%): <span id="res-tarde">0</span> ml</p>
+      <p class="resRecuo2">- Soro: <span id="res-soro-tarde">0</span> ml</p>
+      <p class="resRecuo2">- Outros líquidos: <span id="res-outros-tarde">0</span> ml</p>
+
+      <p class="resRecuo1">Noite (25%): <span id="res-noite">0</span> ml</p>
+      <p class="resRecuo2">- Soro: <span id="res-soro-noite">0</span> ml</p>
+      <p class="resRecuo2">- Outros líquidos: <span id="res-outros-noite">0</span> ml</p>
+    </div>
+
+  </div>
+  <script src="src/js/script.js"></script>
 </body>
+
 </html>
