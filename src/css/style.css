@@ -38,9 +38,9 @@ body {
   /* margin-right: 0.5rem; */
 }
 
-h1 {
+h1, h2 {
   color: var(--color-violeta-cosmico);
-  font-size: 1.8rem;
+  font-size: 1.6em;
   text-align: center;
 }
 
