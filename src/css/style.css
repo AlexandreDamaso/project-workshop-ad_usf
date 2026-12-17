@@ -1,4 +1,4 @@
-@import url(../bts/css/bootstrap-grid.min.css);
+/* @import url(../bts/css/bootstrap-grid.min.css); */
 @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
 
 :root {
@@ -44,6 +44,16 @@ h1, h2 {
   text-align: center;
 }
 
+.seletores {
+  width: 150px;
+  background-color: #ccc;
+  
+}
+
+.btn-check:checked + .seletores {
+  background-color: var(--color-violeta-cosmico);
+}
+
 #peso {
   width: 100%;
   padding: 10px;
@@ -52,7 +62,7 @@ h1, h2 {
   font-size: x-large;
   font-weight: bold;
   text-align: center;
-  margin: 20px 0;
+  margin: 10px 0;
 }
 
 #peso::-webkit-inner-spin-button,
@@ -78,7 +88,7 @@ h1, h2 {
   color: white;
   border: none;
   border-radius: 5px;
-  padding: 10px 15px;
+  padding: 6px 15px;
   font-size: large;
   cursor: pointer;
   width: 120px;
@@ -110,8 +120,9 @@ h1, h2 {
 
 .resTitle {
   margin-bottom: 10px;
-  color: var(--color-violeta-cosmico);
+  color: red;
   text-align: center;
+  font-size: 15px;
 }
 
 .resRecuo1 {

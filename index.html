@@ -5,6 +5,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>USFácil</title>
+  <link rel="stylesheet" href="./src/bts/css/bootstrap.min.css">
   <link rel="icon" type="image/x-icon" href="./favicon.ico" />
   <link rel="stylesheet" href="src/css/style.css">
 </head>
@@ -15,12 +16,15 @@
     <h1>Calculadora de Hidratação</h1>
     <h2>..:: Dengue ::..</h2>
 
-    <input 
-      type="text" 
-      name="peso" 
-      id="peso" 
-      inputmode="decimal" 
-      placeholder="Digite o peso em Kg"
+    <div class="botoes">
+      <input type="radio" class="btn-check" name="grupo" id="adulto" autocomplete="off" checked>
+      <label class="btn btn-secondary seletores" for="adulto">Adulto</label>
+
+      <input type="radio" class="btn-check" name="grupo" id="crianca" autocomplete="off">
+      <label class="btn btn-secondary seletores" for="crianca">Criança &lt;13 anos</label>
+    </div>
+
+    <input type="text" name="peso" id="peso" inputmode="decimal" placeholder="Digite o peso em Kg"
       oninput="apenasNumerosEVirgula(this)">
 
     <div class="botoes">
@@ -28,13 +32,23 @@
       <button class="limpar">Limpar</button>
     </div>
     <div id="resultado">
-      <p class="res resTitle">RESULTADO</p>
-      <p class="res">Grupo: <span id="res-grupo">Adulto</span></p>
+      <p class="res resTitle"><u>RESULTADO</u></p>
+      <p class="res">Grupo: <span id="res-grupo"></span></p>
       <p class="res">Peso do Paciente: <span id="res-peso">0</span></p>
       <p class="res">Total de líquido em 24h: <span id="res-total-liquido">0</span> ml</p>
       <p class="resRecuo2">- Soro: <span id="res-soro">0</span> ml</p>
-      <p class="resRecuo2">- Outros líquidos: <span id="res-outros">0</span> ml</p><br>
+      <p class="resRecuo2">- Outros líquidos: <span id="res-outros">0</span> ml</p>
 
+      <p class="res resTitle"><u>ORIENTAÇÃO PARA HIDRATAÇÃO ORAL</u></p>
+      <p class="resRecuo1">Primeiras 4 a 6 horas: <span id="res-primeiras-horas">0</span> ml</p>
+      <p class="resRecuo2">- Soro: <span id="res-soro-primeiras-horas">0</span> ml</p>
+      <p class="resRecuo2">- Outros líquidos: <span id="res-outros-primeiras-horas">0</span> ml</p>
+
+      <p class="resRecuo1">Demais horas do dia: <span id="res-demais-horas">0</span> ml</p>
+      <p class="resRecuo2">- Soro: <span id="res-soro-demais-horas">0</span> ml</p>
+      <p class="resRecuo2">- Outros líquidos: <span id="res-outros-demais-horas">0</span> ml</p>
+
+      <!--      
       <p class="res">Sugestão por Período:</p>
       <p class="resRecuo1">Manhã (50%): <span id="res-manha">0</span> ml</p>
       <p class="resRecuo2">- Soro: <span id="res-soro-manha">0</span> ml</p>
@@ -47,10 +61,11 @@
       <p class="resRecuo1">Noite (25%): <span id="res-noite">0</span> ml</p>
       <p class="resRecuo2">- Soro: <span id="res-soro-noite">0</span> ml</p>
       <p class="resRecuo2">- Outros líquidos: <span id="res-outros-noite">0</span> ml</p>
+    -->
     </div>
 
   </div>
-  <script src="src/js/script.js"></script>
+  <script defer src="src/js/script.js"></script>
 </body>
 
 </html>
