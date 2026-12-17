@@ -1,2 +1,2 @@
-# project-workshop-ad_usf
-App para auxiliar a USF
+# site-utility-usfacil
+Site com funções utilitarias para auxiliar a USF
